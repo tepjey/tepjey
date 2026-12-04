@@ -6,13 +6,14 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0f6b66?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athif-uzair-5194a0389/)
 [![SlipSnap](https://img.shields.io/badge/SlipSnap-live-0f6b66)](https://slipsnap.pages.dev/)
+[![openotes](https://img.shields.io/badge/openotes-GitHub-0f6b66)](https://github.com/tepjey/openotes)
 [![Ko-fi](https://img.shields.io/badge/Support_on_Ko--fi-c9a46a?logo=kofi&logoColor=white)](https://ko-fi.com/athifuzair)
 
 </div>
 
 ## About
 
-I'm a student at the International Islamic University Malaysia (IIUM). I build tools that solve problems I and my friends run into on campus, then ship them, support them and keep them running. My work covers front-end and full-stack web development, payments and deployment, and machine learning coursework.
+I'm a student at the International Islamic University Malaysia (IIUM). I build tools that solve problems I and my friends run into on campus, then ship them, support them and keep them running. My work covers front-end and full-stack web development, local AI and speech/vision pipelines, payments and deployment, and machine learning coursework.
 
 ## Featured: SlipSnap
 
@@ -29,10 +30,22 @@ I'm a student at the International Islamic University Malaysia (IIUM). I build t
 
 The original [IIUM Schedule Converter](https://github.com/tepjey/iium-schedule-converter) address now redirects to SlipSnap.
 
+## Featured: openotes
+
+<a href="https://github.com/tepjey/openotes"><img src="https://raw.githubusercontent.com/tepjey/openotes/main/docs/hero-banner.png" alt="openotes: turn lectures, videos, audio recordings, and slide decks into structured study notes locally" width="640" /></a>
+
+[**openotes**](https://github.com/tepjey/openotes) runs locally on Windows and transforms live lectures, YouTube videos, Shorts, Reels, TikToks, audio recordings, and `.pptx` / `.pdf` slide decks into structured Markdown, PDF, and Word study notes.
+
+- **Background lecture recorder.** Auto-detects Google Meet, Zoom, Teams, Discord, and open browsers; records the target window occlusion-free via Windows Graphics Capture with isolated app audio (WASAPI process-tree loopback), optional mic, Audio-only mode, auto-stop timer, a clickable Dynamic Island status pill, native Windows alerts, and attached reference slides or YouTube links.
+- **Local speech-to-text & OCR.** Uses video captions when available, falls back to GPU/CPU ASR (**NVIDIA Parakeet TDT 0.6B v3**, **Whisper Large v3**, and **Malaysian Whisper Large v3 Turbo** for Malay/Manglish), and runs frame sampling with **EasyOCR / Tesseract** plus vision figure analysis.
+- **Study workspace.** Clickable video timestamps, inline Markdown/visual editing, `.md` / `.pdf` / `.docx` export, note style presets, and a side-by-side **Ask AI** chat panel powered by **Ollama / LM Studio** (offline) or **OpenRouter**.
+- **Engineering.** FastAPI, Python, PyTorch (CUDA), ONNX Runtime, FFmpeg, `windows-capture`, and a vanilla HTML/CSS/JS glassmorphism workbench.
+
 ## Currently developing
 
 | Project | Status |
 | --- | --- |
+| **[openotes](https://github.com/tepjey/openotes)** | Active. Expanding local-first lecture capture and study note synthesis — recently added occlusion-free background window recording, isolated app audio, reference slide attachments, and Malaysian Whisper STT. |
 | **AURA 2.0** | Active. Version 2 is a full rewrite of my competition prototype: a React and TypeScript interface on a FastAPI backend, with mood-aware chat in English and Bahasa Melayu, flashcards and quizzes, a study planner and a focus timer, all running on your own computer. Now building a Windows desktop "notch" for it: a small black pill at the top of the screen that shows the time, glows in your mood colour and expands into a focus timer, mood check-in, calendar and quick chat. |
 | **[SlipSnap GPA and CGPA calculator](https://slipsnap.pages.dev/cgpa)** | Live and still growing. It supports both the existing and the revised IIUM grading scales, a target planner, and Pro extras such as saved "what if" scenarios, plan images and CSV or PDF export. Next: more checks against the academic regulations. |
 | **Rakaat Counter** | In development. A simple counter that keeps track of your rakaat during prayer. |
@@ -54,7 +67,8 @@ The original [IIUM Schedule Converter](https://github.com/tepjey/iium-schedule-c
 **Languages:** JavaScript · TypeScript · Python · HTML · CSS
 **Front end:** React · Vite · Tailwind CSS · Framer Motion · Electron
 **Back end and data:** FastAPI · Cloudflare Pages Functions · Stripe
-**Tooling:** Git · GitHub Actions · Vitest · ESLint · Cloudflare · Vercel · Remotion
+**AI & media:** PyTorch · CUDA · ONNX Runtime · Ollama · FFmpeg · Windows Graphics Capture
+**Tooling:** Git · GitHub Actions · Vitest · ESLint · Ruff · Cloudflare · Vercel · Remotion
 
 ## Get in touch
 
