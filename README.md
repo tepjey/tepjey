@@ -1,6 +1,6 @@
-<!-- Header Banner -->
+<!-- Header Banner (self-hosted SVG so it never goes down) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:181a20,55:1e2433,100:89b4fa&height=190&section=header&text=A'thif%20Uzair&fontSize=44&fontColor=89b4fa&fontAlignY=38&desc=CS%20(AI)%20%40%20IIUM%20%C2%B7%20Practical%20Web%20Apps%20%26%20Local%20AI&descAlignY=58&descSize=15&descColor=cdd6f4&animation=fadeIn" width="100%" alt="A'thif Uzair header banner" />
+  <img src="./assets/header.svg" width="100%" alt="A'thif Uzair header banner" />
 </div>
 
 <!-- Typing Terminal Prompt -->
@@ -137,10 +137,10 @@
   <table>
     <tr>
       <td width="54%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=tepjey&show_icons=true&hide_border=true&bg_color=181a20&title_color=89b4fa&icon_color=7dcfff&text_color=cdd6f4&ring_color=89b4fa" width="100%" alt="GitHub Stats" />
+        <img src="https://github-stats-extended.vercel.app/api?username=tepjey&show_icons=true&hide_border=true&bg_color=181a20&title_color=89b4fa&icon_color=7dcfff&text_color=cdd6f4&ring_color=89b4fa" width="100%" alt="GitHub Stats" />
       </td>
       <td width="46%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tepjey&layout=compact&hide_border=true&bg_color=181a20&title_color=89b4fa&text_color=cdd6f4" width="100%" alt="Top Languages" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tepjey&layout=compact&hide_border=true&bg_color=181a20&title_color=89b4fa&text_color=cdd6f4" width="100%" alt="Top Languages" />
       </td>
     </tr>
     <tr>
@@ -150,7 +150,7 @@
     </tr>
     <tr>
       <td colspan="2" align="center">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=tepjey&bg_color=181a20&color=89b4fa&line=7dcfff&point=cdd6f4&area=true&area_color=89b4fa&hide_border=true" width="100%" alt="Activity Graph" />
+        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tepjey&bg_color=181a20&color=89b4fa&line=7dcfff&point=cdd6f4&area=true&area_color=89b4fa&hide_border=true" width="100%" alt="Activity Graph" />
       </td>
     </tr>
   </table>
@@ -171,11 +171,6 @@
 
 <!-- Recent GitHub Activity (auto-updated by .github/workflows/activity.yml) -->
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2](https://github.com/tepjey/openotes/issues/2) in [tepjey/openotes](https://github.com/tepjey/openotes)
-2. 💪 Opened PR [#389](https://github.com/mjhea0/awesome-fastapi/pull/389) in [mjhea0/awesome-fastapi](https://github.com/mjhea0/awesome-fastapi)
-3. 💪 Opened PR [#22](https://github.com/pedramnj/awesome-local-ai/pull/22) in [pedramnj/awesome-local-ai](https://github.com/pedramnj/awesome-local-ai)
-4. 💪 Opened PR [#209](https://github.com/EndoTheDev/Awesome-Ollama/pull/209) in [EndoTheDev/Awesome-Ollama](https://github.com/EndoTheDev/Awesome-Ollama)
-5. ❗ Opened issue [#3](https://github.com/tepjey/openotes/issues/3) in [tepjey/openotes](https://github.com/tepjey/openotes)
 <!--END_SECTION:activity-->
 
 ---
@@ -186,5 +181,5 @@ Best reached on **[LinkedIn](https://www.linkedin.com/in/athif-uzair-5194a0389/)
 Using **SlipSnap** and spotted something off? Use the built-in **"Report this problem"** button inside the app.
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:89b4fa,45:1e2433,100:181a20&height=95&section=footer" width="100%" alt="Footer wave" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer wave" />
 </div>
