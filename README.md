@@ -171,11 +171,11 @@
 
 <!-- Recent GitHub Activity (auto-updated by .github/workflows/activity.yml) -->
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2](https://github.com/tepjey/openotes/issues/2) in [tepjey/openotes](https://github.com/tepjey/openotes)
-2. 💪 Opened PR [#389](https://github.com/mjhea0/awesome-fastapi/pull/389) in [mjhea0/awesome-fastapi](https://github.com/mjhea0/awesome-fastapi)
-3. 💪 Opened PR [#22](https://github.com/pedramnj/awesome-local-ai/pull/22) in [pedramnj/awesome-local-ai](https://github.com/pedramnj/awesome-local-ai)
-4. 💪 Opened PR [#209](https://github.com/EndoTheDev/Awesome-Ollama/pull/209) in [EndoTheDev/Awesome-Ollama](https://github.com/EndoTheDev/Awesome-Ollama)
-5. ❗ Opened issue [#3](https://github.com/tepjey/openotes/issues/3) in [tepjey/openotes](https://github.com/tepjey/openotes)
+1. 🔒 Closed issue [#3](https://github.com/tepjey/openotes/issues/3) in [tepjey/openotes](https://github.com/tepjey/openotes)
+2. ❗ Opened issue [#2](https://github.com/tepjey/openotes/issues/2) in [tepjey/openotes](https://github.com/tepjey/openotes)
+3. 💪 Opened PR [#389](https://github.com/mjhea0/awesome-fastapi/pull/389) in [mjhea0/awesome-fastapi](https://github.com/mjhea0/awesome-fastapi)
+4. 💪 Opened PR [#22](https://github.com/pedramnj/awesome-local-ai/pull/22) in [pedramnj/awesome-local-ai](https://github.com/pedramnj/awesome-local-ai)
+5. 💪 Opened PR [#209](https://github.com/EndoTheDev/Awesome-Ollama/pull/209) in [EndoTheDev/Awesome-Ollama](https://github.com/EndoTheDev/Awesome-Ollama)
 <!--END_SECTION:activity-->
 
 ---
