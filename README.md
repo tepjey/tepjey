@@ -91,7 +91,6 @@
 | **AURA 2.0** | `active` | Full React + TypeScript + FastAPI rewrite of my local-first study companion (EN/BM mood-aware chat, flashcards, quizzes) + a glowing Windows desktop "notch" widget. |
 | **[SlipSnap GPA & CGPA](https://slipsnap.pages.dev/cgpa)** | `live` | Existing & revised IIUM grading scales, target planner, Pro "what-if" scenarios, plan images & CSV/PDF export. |
 | **Rakaat Counter** | `building` | Lightweight counter to track rakaat during prayer. |
-| **SlipSnap Theme Requests** | `planned` | Community-submitted Pro themes (kulliyyah colors, student society branding). |
 
 <details>
 <summary><strong>More Projects &amp; Competition Work</strong> (click to expand)</summary>
@@ -100,7 +99,7 @@
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[AURA](https://github.com/tepjey/AURA)** | **Top Silver Award (CFS IIUM YIC 2025) & Silver Medal (PITRAM 2025, UniSZA).** Local-first study companion with webcam mood reading, EN/BM Gemini chat, flashcards, timetable & focus timer. | React, TypeScript, FastAPI, Python, Gemini, Electron |
+| **AURA** | **Top Silver Award (CFS IIUM YIC 2025) & Silver Medal (PITRAM 2025, UniSZA).** Local-first study companion with webcam mood reading, EN/BM Gemini chat, flashcards, timetable & focus timer. | React, TypeScript, FastAPI, Python, Gemini, Electron |
 | **Facial Expression Recognition** | BICS 2303 Intelligent Systems project classifying 7 emotions via pixel features & landmark geometry ratios across SVM, Decision Tree & Random Forest models. | Python, dlib |
 | **IIUM GardenGigs** | System Analysis & Design campus micro-employment platform with verified profiles, wage transparency, payment flow & UML models. | HTML, CSS, JavaScript |
 | **Ringside** | Website and interactive macro bowl builder for a restaurant in Kuching. | React, TanStack Router, Tailwind CSS, Framer Motion |
